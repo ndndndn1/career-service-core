@@ -1,0 +1,33 @@
+{
+  "eventType": "COMPLETE",
+  "eventTime": "2026-08-13T00:00:00Z",
+  "run": {
+    "runId": "bootstrap-career-service-core",
+    "facets": {
+      "career.flowprint": {
+        "traceId": "bootstrap-career-service-core"
+      }
+    }
+  },
+  "job": {
+    "namespace": "career.modules",
+    "name": "career-service-core"
+  },
+  "inputs": [
+    {
+      "namespace": "career",
+      "name": "requirements-v2"
+    }
+  ],
+  "outputs": [
+    {
+      "namespace": "career.modules",
+      "name": "contracts-core"
+    },
+    {
+      "namespace": "career.modules",
+      "name": "runtime-core"
+    }
+  ],
+  "producer": "https://github.com/ndndndn1/career-service-core"
+}
