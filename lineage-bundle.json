@@ -2,32 +2,32 @@
   "eventType": "COMPLETE",
   "eventTime": "2026-08-13T00:00:00Z",
   "run": {
-    "runId": "bootstrap-career-service-core",
+    "runId": "bootstrap-flow-service-core",
     "facets": {
-      "career.flowprint": {
-        "traceId": "bootstrap-career-service-core"
+      "flow.flowprint": {
+        "traceId": "bootstrap-flow-service-core"
       }
     }
   },
   "job": {
-    "namespace": "career.modules",
-    "name": "career-service-core"
+    "namespace": "flow.modules",
+    "name": "flow-service-core"
   },
   "inputs": [
     {
-      "namespace": "career",
-      "name": "requirements-v2"
+      "namespace": "flow",
+      "name": "workflow-input"
     }
   ],
   "outputs": [
     {
-      "namespace": "career.modules",
+      "namespace": "flow.modules",
       "name": "contracts-core"
     },
     {
-      "namespace": "career.modules",
+      "namespace": "flow.modules",
       "name": "runtime-core"
     }
   ],
-  "producer": "https://github.com/ndndndn1/career-service-core"
+  "producer": "https://github.com/ndndndn1/flow-service-core"
 }
