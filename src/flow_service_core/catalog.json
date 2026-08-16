@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.1.0",
+  "package_version": "0.2.0",
+  "repository": "flow-service-core",
+  "modules": [
+    {
+      "id": "contracts-core",
+      "module_ref": "flow-service-core/contracts-core@0.2.0",
+      "version": "0.2.0",
+      "schema_version": "1.1.0",
+      "entrypoint": "POST /v1/run",
+      "input_ports": {
+        "type": "object",
+        "properties": {
+          "required": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "document": {
+            "type": "object",
+            "properties": {},
+            "additionalProperties": true
+          }
+        },
+        "additionalProperties": true
+      },
+      "output_ports": {
+        "type": "object",
+        "properties": {
+          "valid": {
+            "type": "boolean"
+          },
+          "missing": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "schema_version": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true,
+        "required": [
+          "valid",
+          "missing",
+          "schema_version"
+        ]
+      },
+      "schema_hash": "sha256:34474bce5aeca8b1e59526fbd2dda17ac1619a1c44ea5fccff6534fdc5e15e57"
+    },
+    {
+      "id": "runtime-core",
+      "module_ref": "flow-service-core/runtime-core@0.2.0",
+      "version": "0.2.0",
+      "schema_version": "1.1.0",
+      "entrypoint": "POST /v1/run",
+      "input_ports": {
+        "type": "object",
+        "properties": {
+          "correlation_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "additionalProperties": true
+      },
+      "output_ports": {
+        "type": "object",
+        "properties": {
+          "accepted": {
+            "type": "boolean"
+          },
+          "correlation_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "keys": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": true,
+        "required": [
+          "accepted",
+          "correlation_id",
+          "keys"
+        ]
+      },
+      "schema_hash": "sha256:fd7bf5ad7bb98358f6898037887712d94c78a298f9e7536890fd96af64375f6f"
+    }
+  ]
+}

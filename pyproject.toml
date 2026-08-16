@@ -1,7 +1,7 @@
 [project]
-name = "career-service-core"
-version = "0.1.0"
-description = "Stable wire contracts and runtime dispatch for career modules"
+name = "flow-service-core"
+version = "0.2.0"
+description = "Stable wire contracts and runtime dispatch for composable modules"
 requires-python = ">=3.12"
 dependencies = []
 
@@ -9,14 +9,14 @@ dependencies = []
 dev = ["pytest>=8.3", "ruff>=0.9"]
 
 [project.scripts]
-career-service-core = "career_service_core.cli:main"
+flow-service-core = "flow_service_core.cli:main"
 
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/career_service_core"]
+packages = ["src/flow_service_core"]
 
 [tool.ruff]
 line-length = 100
